@@ -1,10 +1,8 @@
 ---
-id: ADR-00009
+status: accepted
+date: 2026-12-11
 description: An async Store trait for persisting and loading Conversation state, with an InMemoryStore default implementation
 authors: [rsarvanan]
-superseded_by:
-updated: 2026-12-11
-tags: [store, persistence, memory]
 ---
 # Store Trait
 

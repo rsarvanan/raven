@@ -120,7 +120,7 @@ raven
 
 ## Design Decisions
 
-Architecture decisions are documented as ADRs in [`docs/adr/`](docs/adr/).
+Architecture decisions are documented in [`docs/decisions/`](docs/decisions/).
 
 ## Roadmap
 

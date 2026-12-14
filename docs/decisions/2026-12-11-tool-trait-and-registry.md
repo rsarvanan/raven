@@ -1,10 +1,8 @@
 ---
-id: ADR-00006
+status: accepted
+date: 2026-12-11
 description: Define an async Tool trait and ToolRegistry for provider-agnostic tool definitions, schema generation via schemars, and dispatch by name
 authors: [rsarvanan]
-superseded_by:
-updated: 2026-12-11
-tags: [tools, registry, schemars]
 ---
 # Tool Trait and Registry
 
