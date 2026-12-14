@@ -1,10 +1,8 @@
 ---
-id: ADR-00001
+status: accepted
+date: 2026-12-11
 description: Define raven-native message types (Role, Content, Message, CompletionRequest/Response) so provider implementations map to one shared format and calling code never touches provider-specific wire formats
 authors: [rsarvanan]
-superseded_by:
-updated: 2026-12-11
-tags: [types, serde, message]
 ---
 # Core Message Types
 

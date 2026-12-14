@@ -1,10 +1,8 @@
 ---
-id: ADR-00005
+status: accepted
+date: 2026-12-11
 description: Implement the Provider trait for any OpenAI-compatible API (OpenAI, vLLM, llama.cpp) using async-openai with configurable base URL
 authors: [rsarvanan]
-superseded_by:
-updated: 2026-12-11
-tags: [openai, async-openai, vllm]
 ---
 # OpenAI-Compatible Provider
 
