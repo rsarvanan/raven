@@ -1,5 +1,6 @@
 ---
 id: ADR-00006
+status: accepted
 description: Define an async Tool trait and ToolRegistry for provider-agnostic tool definitions, schema generation via schemars, and dispatch by name
 authors: [rsarvanan]
 superseded_by:

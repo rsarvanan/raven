@@ -1,5 +1,6 @@
 ---
 id: ADR-00004
+status: accepted
 description: Implement the Provider trait for Ollama using its OpenAI-compatible endpoint, enabling local open-weight model usage with zero-config defaults
 authors: [rsarvanan]
 superseded_by:

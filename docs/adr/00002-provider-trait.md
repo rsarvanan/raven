@@ -1,5 +1,6 @@
 ---
 id: ADR-00002
+status: accepted
 description: Define an async Provider trait so calling code works against any LLM backend (Anthropic, Ollama, OpenAI-compat) through one interface, with both batch and streaming completions
 authors: [rsarvanan]
 superseded_by:

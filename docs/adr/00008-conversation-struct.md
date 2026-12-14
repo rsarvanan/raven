@@ -1,5 +1,6 @@
 ---
 id: ADR-00008
+status: accepted
 description: A Conversation struct that holds multi-turn message history, estimates token usage, truncates when approaching the context window, and builds CompletionRequests
 authors: [rsarvanan]
 superseded_by:

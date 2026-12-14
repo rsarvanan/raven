@@ -1,5 +1,6 @@
 ---
 id: ADR-00007
+status: accepted
 description: Wire Provider and ToolRegistry into an agent loop that sends requests, dispatches tool calls, feeds results back, and repeats until the model stops calling tools
 authors: [rsarvanan]
 superseded_by:

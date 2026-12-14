@@ -1,5 +1,6 @@
 ---
 id: ADR-00003
+status: accepted
 description: Implement the Provider trait for Anthropic's Messages API with reqwest, mapping Anthropic's content block model and SSE streaming to raven's unified types
 authors: [rsarvanan]
 superseded_by:
